@@ -28,7 +28,7 @@ async def back_start(c: CallbackQuery):
 
 @router.callback_query(F.data.in_({"start:ios", "start:android", "start:how"}))
 async def guide(c: CallbackQuery):
-    await show(c, GUIDE, texts.GUIDE, k.back_start_kb())
+    await show(c, GUIDE, texts.GUIDE, k.guide_kb())
     await c.answer()
 
 
