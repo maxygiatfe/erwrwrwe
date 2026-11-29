@@ -27,6 +27,13 @@ def back_start_kb():
     return kb([[btn("⬅️ Назад", cb="start:back", style="danger")]])
 
 
+def guide_kb():
+    return kb([
+        [btn("Подключить", url="tg://settings/edit", style="success")],
+        [btn("⬅️ Назад", cb="start:back", style="danger")],
+    ])
+
+
 def main_kb(u):
     chats = (
         btn("🔎 Мои чаты", web_app=WebAppInfo(url=WEBAPP_URL), style="primary")
